@@ -1,0 +1,26 @@
+llm:
+  text_generation: "gemini"
+
+mcp_servers:
+  - name: "telegram"
+    command: "python"
+    args: ["mcp_servers/telegram_server.py"]
+    transport: "sse"
+    port: 8081
+  
+  - name: "gmail"
+    command: "python"
+    args: ["mcp_servers/gmail_server.py"]
+    transport: "sse"
+    port: 8082
+  
+  - name: "gdrive"
+    command: "python"
+    args: ["mcp_servers/gdrive_server.py"]
+    transport: "sse"
+    port: 8083
+  
+  - name: "search"
+    command: "python"
+    args: ["mcp_servers/search_server.py"]
+    transport: "stdio"

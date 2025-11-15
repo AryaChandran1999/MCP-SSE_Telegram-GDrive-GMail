@@ -1,0 +1,16 @@
+{
+  "models": {
+    "ollama": {
+      "type": "ollama",
+      "model": "llama2", 
+      "url": {
+        "generate": "http://localhost:11434/api/generate"
+      }
+    },
+    "gemini": {
+      "type": "gemini",
+      "model": "gemini-2.5-flash",
+      "api_key_env": "GEMINI_API_KEY"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+# Credentials - NEVER COMMIT
+.env
+*.env
+.env.*
+.env.local
+.env.production
+.env.development
+
+# Google API Credentials
+credentials/
+credentials/*.json
+credentials/*.txt
+*credentials.json
+*token.json
+gmail_credentials.json
+sheets_credentials.json
+gmail_token.json
+sheets_token.json
+token*.json
+client_secret*.json
+service-account*.json
+
+# API Keys and Secrets
+api_keys/
+secrets/
+*.key
+*.pem
+*.cert
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+.venv/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+memory_store/
+*.faiss
+*.db
+*.sqlite
